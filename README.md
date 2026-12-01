@@ -1,2 +1,0 @@
-# cafeteria-abuelita
-ensayo

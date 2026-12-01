@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NOMBRE DE LA CAFETERÍA</title>
+
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+
+<body>
+
+    <!-- ==============================
+         ENCABEZADO
+    =============================== -->
+
+    <header class="header">
+
+        <div class="logo">
+            <span>Mis Tres Regalos</span>
+            <small>CAFETERÍA</small>
+        </div>
+
+        <div class="buscador">
+            <span>⌕</span>
+            <input
+                type="text"
+                placeholder="Buscar productos..."
+            >
+        </div>
+
+        <div class="cuenta">
+
+            <span class="icono-cuenta">👤</span>
+
+            <a href="login.html">
+                Iniciar sesión
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- ==============================
+         MENÚ DE NAVEGACIÓN
+    =============================== -->
+
+    <nav class="navbar">
+
+        <a href="index.html">
+            Inicio
+        </a>
+
+        <a href="historia.html">
+            Historia del café
+        </a>
+
+        <a href="productos.html">
+            Productos
+        </a>
+
+        <a href="ordenar.html">
+            Ordenar
+        </a>
+
+        <a href="contacto.html">
+            Contacto
+        </a>
+
+        <a
+            href="ordenar.html"
+            class="btn-ordenar"
+        >
+            ORDENAR AHORA
+        </a>
+
+    </nav>
+
+
+    <!-- ==============================
+         BANNER PRINCIPAL
+    =============================== -->
+
+    <section class="hero">
+
+        <div class="hero-contenido">
+
+            <span class="etiqueta">
+                CAFÉ PARA DISFRUTAR
+            </span>
+
+            <h1>
+                EL SABOR QUE
+                <br>
+                ACOMPAÑA TUS
+                <br>
+                MEJORES MOMENTOS
+            </h1>
+
+            <p>
+                Descubre nuestros productos y disfruta
+                de una deliciosa taza de café.
+            </p>
+
+            <a
+                href="productos.html"
+                class="boton-principal"
+            >
+                VER PRODUCTOS
+            </a>
+
+        </div>
+
+
+        <div class="hero-foto">
+
+            <!--
+                CAMBIA ESTA FOTO POR LA DEL CAFÉ
+                QUE QUIERAS USAR COMO PORTADA.
+            -->
+
+            <img
+                src="img/DXN.png"
+                alt="Café de la cafetería"
+            >
+
+        </div>
+
+    </section>
+
+
+    <!-- ==============================
+         MENÚ DE CATEGORÍAS
+    =============================== -->
+
+    <section class="menu">
+
+        <div class="titulo-menu">
+
+            <h2>
+                Menú
+            </h2>
+
+            <p>
+                ¿Qué se te antoja?
+            </p>
+
+        </div>
+
+
+        <div class="categorias">
+
+            <a
+                href="productos.html"
+                class="categoria"
+            >
+
+                <div class="categoria-icono">
+                    ☕
+                </div>
+
+                <span>
+                    Café
+                </span>
+
+            </a>
+
+
+            <a
+                href="productos.html"
+                class="categoria"
+            >
+
+                <div class="categoria-icono">
+                    🥤
+                </div>
+
+                <span>
+                    Bebidas
+                </span>
+
+            </a>
+
+
+            <a
+                href="productos.html"
+                class="categoria"
+            >
+
+                <div class="categoria-icono">
+                    🍪
+                </div>
+
+                <span>
+                    Complementos
+                </span>
+
+            </a>
+
+
+            <a
+                href="productos.html"
+                class="categoria"
+            >
+
+                <div class="categoria-icono">
+                    🎁
+                </div>
+
+                <span>
+                    Paquetes
+                </span>
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==============================
+         PRODUCTOS DESTACADOS
+    =============================== -->
+
+    <section class="productos">
+
+        <div class="titulo-seccion">
+
+            <div>
+
+                <h2>
+                    Productos destacados
+                </h2>
+
+                <p>
+                    Conoce algunos de nuestros productos.
+                </p>
+
+            </div>
+
+            <a
+                href="productos.html"
+                class="ver-todos"
+            >
+                VER TODOS
+            </a>
+
+        </div>
+
+
+        <div class="productos-grid">
+
+
+            <!-- PRODUCTO 1 -->
+
+            <article class="producto">
+
+                <div class="producto-foto">
+
+                    <img
+                        src="img/cafe1.jpg"
+                        alt="Café DXN"
+                    >
+
+                    <button class="favorito">
+                        ♡
+                    </button>
+
+                </div>
+
+
+                <div class="producto-info">
+
+                    <h3>
+                        Café DXN
+                    </h3>
+
+                    <p>
+                        Delicioso café para disfrutar
+                        en cualquier momento.
+                    </p>
+
+                    <div class="producto-pie">
+
+                        <strong>
+                            $000
+                        </strong>
+
+                        <button
+                            class="agregar"
+                            data-producto="Café DXN"
+                        >
+                            +
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- PRODUCTO 2 -->
+
+            <article class="producto">
+
+                <div class="producto-foto">
+
+                    <img
+                        src="img/cafe2.jpg"
+                        alt="Producto DXN"
+                    >
+
+                    <button class="favorito">
+                        ♡
+                    </button>
+
+                </div>
+
+
+                <div class="producto-info">
+
+                    <h3>
+                        Producto DXN
+                    </h3>
+
+                    <p>
+                        Una opción deliciosa para
+                        acompañar tu día.
+                    </p>
+
+                    <div class="producto-pie">
+
+                        <strong>
+                            $000
+                        </strong>
+
+                        <button
+                            class="agregar"
+                            data-producto="Producto DXN"
+                        >
+                            +
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- PRODUCTO 3 -->
+
+            <article class="producto">
+
+                <div class="producto-foto">
+
+                    <img
+                        src="img/cafe3.jpg"
+                        alt="Café especial"
+                    >
+
+                    <button class="favorito">
+                        ♡
+                    </button>
+
+                </div>
+
+
+                <div class="producto-info">
+
+                    <h3>
+                        Café especial
+                    </h3>
+
+                    <p>
+                        Sabor y calidad para disfrutar
+                        cada taza.
+                    </p>
+
+                    <div class="producto-pie">
+
+                        <strong>
+                            $000
+                        </strong>
+
+                        <button
+                            class="agregar"
+                            data-producto="Café especial"
+                        >
+                            +
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- PRODUCTO 4 -->
+
+            <article class="producto">
+
+                <div class="producto-foto">
+
+                    <img
+                        src="img/cafe4.jpg"
+                        alt="Paquete de café"
+                    >
+
+                    <button class="favorito">
+                        ♡
+                    </button>
+
+                </div>
+
+
+                <div class="producto-info">
+
+                    <h3>
+                        Paquete de café
+                    </h3>
+
+                    <p>
+                        Una excelente opción para
+                        compartir.
+                    </p>
+
+                    <div class="producto-pie">
+
+                        <strong>
+                            $000
+                        </strong>
+
+                        <button
+                            class="agregar"
+                            data-producto="Paquete de café"
+                        >
+                            +
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==============================
+         NUESTRA PROMESA
+    =============================== -->
+
+    <section class="promesa">
+
+        <div class="promesa-contenido">
+
+            <span class="mini-titulo">
+                NUESTRA PROMESA
+            </span>
+
+            <h2>
+                Un café preparado
+                con cariño.
+            </h2>
+
+            <p>
+                Queremos que cada producto que
+                llegue a tus manos sea parte de
+                un momento especial.
+            </p>
+
+
+            <div class="beneficios">
+
+
+                <div class="beneficio">
+
+                    <span>
+                        ☕
+                    </span>
+
+                    <strong>
+                        Buen sabor
+                    </strong>
+
+                    <small>
+                        Productos seleccionados
+                    </small>
+
+                </div>
+
+
+                <div class="beneficio">
+
+                    <span>
+                        ❤️
+                    </span>
+
+                    <strong>
+                        Atención
+                    </strong>
+
+                    <small>
+                        Tratamos a cada cliente
+                        con cariño
+                    </small>
+
+                </div>
+
+
+                <div class="beneficio">
+
+                    <span>
+                        📦
+                    </span>
+
+                    <strong>
+                        Pedidos
+                    </strong>
+
+                    <small>
+                        Ordena desde donde estés
+                    </small>
+
+                </div>
+
+
+                <div class="beneficio">
+
+                    <span>
+                        ✨
+                    </span>
+
+                    <strong>
+                        Calidad
+                    </strong>
+
+                    <small>
+                        Lo mejor para nuestros clientes
+                    </small>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- GALERÍA -->
+
+        <div class="galeria">
+
+            <img
+                src="img/foto1.jpg"
+                alt="Café"
+            >
+
+            <img
+                src="img/foto2.jpg"
+                alt="Café"
+            >
+
+            <img
+                src="img/foto3.jpg"
+                alt="Café"
+            >
+
+            <img
+                src="img/foto4.jpg"
+                alt="Café"
+            >
+
+        </div>
+
+    </section>
+
+
+    <!-- ==============================
+         FRASE FINAL
+    =============================== -->
+
+    <section class="frase">
+
+        <h2>
+            Una taza de café puede
+            convertir un momento común
+            en uno especial.
+        </h2>
+
+        <a href="ordenar.html">
+            ORDENAR AHORA ☕
+        </a>
+
+    </section>
+
+
+    <!-- ==============================
+         FOOTER
+    =============================== -->
+
+    <footer>
+
+        <div class="footer-principal">
+
+            <h2>
+                NOMBRE DE LA CAFETERÍA
+            </h2>
+
+            <p>
+                Café, sabor y buenos momentos.
+            </p>
+
+        </div>
+
+
+        <div class="footer-columna">
+
+            <h3>
+                Explora
+            </h3>
+
+            <a href="index.html">
+                Inicio
+            </a>
+
+            <a href="historia.html">
+                Nuestra historia
+            </a>
+
+            <a href="productos.html">
+                Productos
+            </a>
+
+        </div>
+
+
+        <div class="footer-columna">
+
+            <h3>
+                Ayuda
+            </h3>
+
+            <a href="ordenar.html">
+                Ordenar
+            </a>
+
+            <a href="contacto.html">
+                Contacto
+            </a>
+
+        </div>
+
+
+        <div class="footer-columna">
+
+            <h3>
+                Contacto
+            </h3>
+
+            <p>
+                📱 000 000 0000
+            </p>
+
+            <p>
+                📍 Tu ubicación
+            </p>
+
+        </div>
+
+
+        <div class="copyright">
+
+            © 2026 NOMBRE DE LA CAFETERÍA
+            — Todos los derechos reservados.
+
+        </div>
+
+    </footer>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

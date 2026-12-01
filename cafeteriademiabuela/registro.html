@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Crear cuenta</title>
+
+    <link
+        rel="stylesheet"
+        href="css/estilo.css"
+    >
+
+</head>
+
+
+<body class="pagina-cuenta">
+
+
+    <!-- =========================
+         ENCABEZADO
+    ========================== -->
+
+    <header class="header">
+
+        <div class="logo">
+
+            <a href="index.html">
+
+                <span>
+                    NOMBRE
+                </span>
+
+                <small>
+                    CAFETERÍA
+                </small>
+
+            </a>
+
+        </div>
+
+
+        <div class="cuenta">
+
+            <span>
+                ☕
+            </span>
+
+            <a href="login.html">
+                Iniciar sesión
+            </a>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =========================
+         REGISTRO
+    ========================== -->
+
+    <main class="cuenta-contenedor">
+
+
+        <div class="cuenta-card registro-card">
+
+
+            <div class="cuenta-icono">
+                ☕
+            </div>
+
+
+            <h1>
+                Crear una cuenta
+            </h1>
+
+
+            <p class="cuenta-descripcion">
+                Regístrate para realizar tus pedidos
+                de forma rápida y sencilla.
+            </p>
+
+
+
+            <!-- FORMULARIO -->
+
+            <form id="formRegistro">
+
+
+                <div class="campo">
+
+                    <label for="nombre">
+                        Nombre completo
+                    </label>
+
+                    <input
+                        type="text"
+                        id="nombre"
+                        placeholder="Ej. María López"
+                        required
+                    >
+
+                </div>
+
+
+
+                <div class="campo">
+
+                    <label for="telefono">
+                        Número de teléfono
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="telefono"
+                        placeholder="Ej. 271 000 0000"
+                        required
+                    >
+
+                </div>
+
+
+
+                <div class="campo">
+
+                    <label for="correoRegistro">
+                        Correo electrónico
+                    </label>
+
+                    <input
+                        type="email"
+                        id="correoRegistro"
+                        placeholder="tucorreo@email.com"
+                        required
+                    >
+
+                </div>
+
+
+
+                <div class="campo">
+
+                    <label for="passwordRegistro">
+                        Contraseña
+                    </label>
+
+                    <input
+                        type="password"
+                        id="passwordRegistro"
+                        placeholder="Crea una contraseña"
+                        required
+                    >
+
+                </div>
+
+
+
+                <div class="campo">
+
+                    <label for="passwordConfirmar">
+                        Confirmar contraseña
+                    </label>
+
+                    <input
+                        type="password"
+                        id="passwordConfirmar"
+                        placeholder="Repite tu contraseña"
+                        required
+                    >
+
+                </div>
+
+
+
+                <label class="terminos">
+
+                    <input
+                        type="checkbox"
+                        required
+                    >
+
+                    <span>
+                        Acepto los términos y condiciones.
+                    </span>
+
+                </label>
+
+
+
+                <button
+                    type="submit"
+                    class="btn-cuenta"
+                >
+                    CREAR MI CUENTA
+                </button>
+
+
+            </form>
+
+
+
+            <div class="separador">
+
+                <span>
+                    ¿Ya tienes una cuenta?
+                </span>
+
+            </div>
+
+
+            <a
+                href="login.html"
+                class="btn-registrarse"
+            >
+                INICIAR SESIÓN
+            </a>
+
+
+        </div>
+
+    </main>
+
+
+
+    <footer class="footer-cuenta">
+
+        <p>
+            © 2026 NOMBRE DE LA CAFETERÍA
+        </p>
+
+    </footer>
+
+
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
